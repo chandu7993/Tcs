@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>chandu</h1>
+{% if emp_rec %}
+<table border="2">
+  <thead>
+  <tr>
+    <th>E_name</th><th>E_salary</th><th>E_email</th><th>E_age</th>
+  </tr>
+  </thead>
+  {% for emp in emp_rec %}
+  <tr>
+    <td>{{ emp.E_name }}</td>
+    <td>{{ emp.E_salary }}</td>
+    <td>{{ emp.E_age }}</td>
+    <td>{{ emp.E_email }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endif %}
+</body>
+</html>
